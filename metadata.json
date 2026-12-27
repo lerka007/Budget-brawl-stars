@@ -1,0 +1,6 @@
+{
+  "name": "Бюджетный Brawl Stars",
+  "description": "Быстрая 2D арена с пятью самодельными бойцами: Шули, Бурли, Косяра, Супер нова и Лиун. Столкновение, Захват кристаллов и открытие ящиков.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
